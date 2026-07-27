@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+authors:
+- family-names: "Michaud"
+  given-names: "Olivier"
+- family-names: "Macedo"
+  given-names: "Ricardo"
+- family-names: "Balmau"
+  given-names: "Oana"
+- family-names: "Kemme"
+  given-names: "Bettina"
+title: "Query-Aware DVFS For GPU-Accelerated Relational Databases"
+version: 1.0.0
+date-released: 2027-07-27
+url: "https://github.com/OMichaud0/paper-gpu-database-dvfs/"
